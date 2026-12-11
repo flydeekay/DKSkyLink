@@ -9,10 +9,10 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 | 버전 | 기능 | 설치판 | 포터블(압축만 풀기) |
 |---|---|---|---|
-| **DK SkyLink** | 멀티 + 모델 매칭 + 텍스트 교신 + **VHF 음성 무전** | [DKSkyLink_Setup_2.3.0.exe](release/DKSkyLink_Setup_2.3.0.exe) | [DKSkyLink_2.3.0_Portable.zip](release/DKSkyLink_2.3.0_Portable.zip) |
-| **DK SkyLink Lite** | 멀티 + 모델 매칭 + 텍스트 교신 (음성 없음, 더 가벼움) | [DKSkyLinkLite_Setup_2.3.0.exe](release/DKSkyLinkLite_Setup_2.3.0.exe) | [DKSkyLinkLite_2.3.0_Portable.zip](release/DKSkyLinkLite_2.3.0_Portable.zip) |
+| **DK SkyLink** | 멀티 + 모델 매칭 + 텍스트 교신 + **VHF 음성 무전** | [DKSkyLink_Setup_2.3.0.exe](https://github.com/flydeekay/DKSkyLink/raw/main/release/DKSkyLink_Setup_2.3.0.exe) | [DKSkyLink_2.3.0_Portable.zip](https://github.com/flydeekay/DKSkyLink/raw/main/release/DKSkyLink_2.3.0_Portable.zip) |
+| **DK SkyLink Lite** | 멀티 + 모델 매칭 + 텍스트 교신 (음성 없음, 더 가벼움) | [DKSkyLinkLite_Setup_2.3.0.exe](https://github.com/flydeekay/DKSkyLink/raw/main/release/DKSkyLinkLite_Setup_2.3.0.exe) | [DKSkyLinkLite_2.3.0_Portable.zip](https://github.com/flydeekay/DKSkyLink/raw/main/release/DKSkyLinkLite_2.3.0_Portable.zip) |
 
-링크를 누른 뒤 오른쪽의 **Download raw file(⬇)** 버튼으로 받아요.
+링크를 누르면 바로 다운로드돼요. 브라우저가 "일반적으로 다운로드되지 않는 파일" 경고를 띄우면 **…(더보기) → 유지**를 눌러요.
 두 버전은 같은 서버에 같이 접속돼요. Lite 사용자는 음성만 못 들을 뿐, 서로 보이는 것과 텍스트 교신은 똑같아요.
 
 ## 3분 시작하기
