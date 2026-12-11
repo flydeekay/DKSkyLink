@@ -1,0 +1,21 @@
+// DK SkyLink 플러그인 예제
+// 빌드: csc /target:library /r:"C:\Users\<사용자>\AppData\Local\Programs\DK SkyLink\DKSkyLink.exe" SamplePlugin.cs
+// 만들어진 SamplePlugin.dll을 Plugins 폴더에 넣고 DK SkyLink을 다시 켜면 돼요.
+using DKSkyLink.Plugins;
+
+public class SamplePlugin : IPlugin
+{
+    IBroker _b;
+    public string Name => "샘플 플러그인";
+
+    public void Initialize(IBroker broker)
+    {
+        _b = broker;
+        _b.NetworkConnected += cs => _b.PostDebugMessage(cs + " 로 접속했어요.");
+        _b.PrivateMessageReceived += (from, text) =>
+        {
+            if (text.Trim() == "!ping") _b.SendPrivateMessage(from, "pong");
+        };
+        _b.TransmissionChanged += (cs, on) => { /* 내가 송신 시작(on=true)/끝 */ };
+    }
+}
