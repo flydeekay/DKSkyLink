@@ -9,18 +9,23 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.8, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.9, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.4.8.zip` | 음성판 설치 파일 |
-| `DKSkyLinkLite_Setup_2.4.8.zip` | Lite (음성 없음) 설치 파일 |
-| `DKSkyLink_2.4.8_Portable.zip` / `DKSkyLinkLite_2.4.8_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.4.8.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.4.9.zip` | 음성판 설치 파일 |
+| `DKSkyLinkLite_Setup_2.4.9.zip` | Lite (음성 없음) 설치 파일 |
+| `DKSkyLink_2.4.9_Portable.zip` / `DKSkyLinkLite_2.4.9_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.4.9.zip` | X-Plane 12 플러그인만 따로 |
+
+## 2.4.9 바뀐 점
+
+- **창을 닫으면 시스템 트레이로** — 무전·기체 표시는 계속, 트레이 아이콘 더블클릭으로 열기, 오른쪽 클릭 → 종료 (설정 > 일반에서 끄기 가능)
+- **설치 파일이 예전 버전을 자동으로 지우고 새로 설치** — 실행 중이면 끄고 진행, 설정과 SimConnect.dll은 그대로
 
 ## 2.4.8 바뀐 점
 
-- **X-Plane ↔ MSFS 자세 수정** — 서로 상대가 기수를 땅에 박고 이륙하던 문제(피치·뱅크 부호가 두 심에서 반대) 해결. **X-Plane·MSFS 유저 모두 2.4.8로** 바꿔 주세요.
+- **X-Plane ↔ MSFS 자세 수정** — 서로 상대가 기수를 땅에 박고 이륙하던 문제(피치·뱅크 부호가 두 심에서 반대) 해결. **X-Plane·MSFS 유저 모두 2.4.9로** 바꿔 주세요.
 - **비행 중 버벅임 개선** — 위치 간격이 들쭉날쭉해도 일정한 속도로 부드럽게 이어요
 - **지상 기체가 떠 보이던 문제** — 상대 기체 자신의 지면·무게중심 높이로 맞춤, 푸시백 중 높이 튐 수정
 - **`⋯` 메뉴 통일** — 음성판·Lite, MSFS·X-Plane 모두 같은 메뉴, 심에 맞게 내용만 바뀜 (모델 매칭: VMR ↔ CSL, PTT 키 설정 바로가기)
