@@ -53,7 +53,6 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 |---|---|
 | [설치 방법](docs/INSTALL.md) | 설치판/포터블, SimConnect.dll, 기체 모델 팩(FSLTL·AIG), SmartScreen 경고 |
 | [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 레이더, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
-| [서버 운영](docs/SERVER.md) | (운영자용) 오라클 서버 점검·비밀번호 변경 |
 | [변경 기록](CHANGELOG.md) | 버전별 바뀐 점 |
 | [X-Plane 12 설치](docs/XPLANE.md) | 플러그인 설치, CSL 모델(Bluebell), 접속 확인, 문제 해결 |
 | [문제 해결](docs/TROUBLESHOOTING.md) | 접속 실패, 기체가 안 보임, 소리 문제, PTT 인식 |
