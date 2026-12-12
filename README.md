@@ -1,6 +1,6 @@
 # DK SkyLink
 
-**MSFS 2020 / 2024 멀티플레이 프로그램** — 서로의 비행기를 내 심에 띄우고(기종·리버리 매칭), 같은 주파수끼리 텍스트·VHF 음성으로 교신해요.
+**MSFS 2020 / 2024 · X-Plane 12(시험판) 멀티플레이 프로그램** — 서로의 비행기를 내 심에 띄우고(기종·리버리 매칭), 같은 주파수끼리 텍스트·VHF 음성으로 교신해요.
 Fly with Deekay 커뮤니티에서 만들었어요.
 
 ![DK SkyLink 화면](docs/images/screenshot.png)
@@ -8,6 +8,27 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 ## 다운로드
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
+
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.1).
+
+| 파일 | 내용 |
+|---|---|
+| `DKSkyLink_Setup_2.4.1.zip` | 음성판 설치 파일 |
+| `DKSkyLinkLite_Setup_2.4.1.zip` | Lite (음성 없음) 설치 파일 |
+| `DKSkyLink_2.4.1_Portable.zip` / `DKSkyLinkLite_2.4.1_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.4.1.zip` | X-Plane 12 플러그인만 따로 |
+
+## 2.4.1 바뀐 점
+
+- **시작하자마자 꺼지는 문제 수정** — PTT용 조이스틱 이름을 읽을 때 버퍼 크기가 맞지 않아 메모리가 깨지던 버그(Windows 오류 0xC0000374). 조이스틱 이름도 이제 한 글자가 아니라 제대로 보여요. (음성판만 해당, Lite는 영향 없음)
+- 기본 서버를 Fly with Deekay 오라클 서버(`161.33.3.170`)로 변경, 예전 주소 설정은 자동으로 옮겨요
+
+## 2.4.0 바뀐 점
+
+- **X-Plane 12 지원 (시험판)** — XPMP2 기반 플러그인. MSFS 사용자와 같은 서버에서 서로 보여요 → [X-Plane 12 설치](docs/XPLANE.md)
+- **VRAM 절약** — 기본 최대 20대, 가까운 8대만 항공사 리버리, AI용 가벼운 모델(FSLTL·AIG) 우선 (설정 > 일반)
+- **택싱 부드럽게** — 심 프레임마다 위치 갱신, 지면 높이 자주 읽기, 보간 개선
+- 기종 코드 별칭 (MD1F→MD11, A35X→A35K 등), "SimConnect.dll 없음" 상태 표시
 
 ## 3분 시작하기
 
@@ -26,13 +47,14 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 | [설치 방법](docs/INSTALL.md) | 설치판/포터블, SimConnect.dll, 기체 모델 팩(FSLTL·AIG), SmartScreen 경고 |
 | [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 레이더, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
 | [서버 열기](docs/SERVER.md) | 내 PC를 서버로 쓰기, 포트포워딩, 방화벽, DDNS, 전용 서버 실행 |
+| [X-Plane 12 설치](docs/XPLANE.md) | 플러그인 설치, CSL 모델(Bluebell), 접속 확인, 문제 해결 |
 | [문제 해결](docs/TROUBLESHOOTING.md) | 접속 실패, 기체가 안 보임, 소리 문제, PTT 인식 |
 
 ## 요구 사항
 
 - Windows 10 / 11 (64비트) — 기본 탑재된 .NET Framework 4.8로 동작, 따로 설치할 런타임 없음
-- Microsoft Flight Simulator 2020 또는 2024
-- SimConnect.dll — vPilot 또는 MSFS SDK가 있으면 자동으로 찾아요 ([설치 방법](docs/INSTALL.md#2-simconnectdll))
+- Microsoft Flight Simulator 2020 / 2024, 또는 X-Plane 12 (+ CSL 모델)
+- (MSFS) SimConnect.dll — vPilot 또는 MSFS SDK가 있으면 자동으로 찾아요 ([설치 방법](docs/INSTALL.md#2-simconnectdll))
 
 ## 알아 둘 점
 
@@ -51,8 +73,11 @@ cd installer && makensis setup.nsi           # 음성판 설치 파일
 cd installer && makensis -DLITE setup.nsi    # Lite 설치 파일
 ```
 
+X-Plane 플러그인은 `xplane/build.sh` 로 교차 빌드해요 (zig c++, [XPMP2](https://github.com/TwinFan/XPMP2) v3.8.0 소스와 X-Plane SDK 4.4.0 필요, `XPMP2=` `SDK=` 로 경로 지정).
+
 음성판은 `VOICE` 기호를 켜고, Lite는 음성·PTT 소스(`Audio/WinMM.cs`, `Audio/VoiceEngine.cs`, `Input/PttInput.cs`)를 빼고 빌드해요.
 
 ## 라이선스
 
 [GPL-3.0](LICENSE) — 수정·재배포할 수 있지만, 수정한 프로그램을 배포할 때는 소스도 같은 라이선스로 공개해야 해요.
+X-Plane 플러그인은 XPMP2(MIT, `xplane/third_party/XPMP2-LICENSE.txt`)를 포함해요.

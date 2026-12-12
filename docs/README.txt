@@ -103,3 +103,16 @@ Fly with Deekay
   송신 불가: 무전기 전원이 없어요  → 배터리/에비오닉스 스위치
   상대 말이 안 들림                → 내 COM 주파수, 수신 스위치, 조종석 COM 볼륨, 거리
   설정·로그 폴더: %LOCALAPPDATA%\DKSkyLink
+
+■ X-Plane 12 (2.4 새 기능, 시험판)
+  1) ⋯ 메뉴 → "X-Plane 12 플러그인 설치…" (또는 XPlanePlugin\DKSkyLink 폴더를 X-Plane 12\Resources\plugins 에 복사)
+  2) CSL 모델(Bluebell 등)을 X-Plane 12\Resources\plugins\DKSkyLink\Resources\CSL 에 넣기
+     (xPilot 을 쓰고 있으면 xPilot 의 CSL 폴더를 자동으로 같이 써요)
+  3) DK SkyLink 앱을 켠 상태에서 X-Plane 실행 → 상단에 "● X-Plane 12" 표시
+  MSFS 사용자와 X-Plane 사용자가 같은 서버에서 서로 보여요. 상대 기체는 기종(ICAO)·항공사 코드로 CSL 모델을 골라요.
+  X-Plane 쪽 기록: X-Plane 12\Log.txt 의 "DK SkyLink" 줄.
+
+■ VRAM 경고 / 택싱 끊김 (2.4)
+  설정 > 일반:  최대 표시 기체 수(기본 20), 항공사 리버리 대수(가까운 8대, 나머지는 기종 기본 리버리)
+  기본은 AI용 가벼운 모델(FSLTL·AIG)만 써요. "일반(풀) 기체도 쓰기"를 켜면 VRAM 을 많이 써요.
+  위치는 심이 화면을 그릴 때마다 갱신하고, 지면 높이도 자주 읽어서 택싱이 부드러워졌어요.
