@@ -54,4 +54,8 @@ MSFS와 통신하는 데 필요한 파일이에요. 아래 순서로 **자동으
 - 설치 기체 목록은 vPilot 스캔 결과(`ModelScanResult-*.xml`)가 있으면 그걸 쓰고, 없으면 처음 한 번 직접 스캔해요(조금 걸려요).
 - 설정·로그는 `%LOCALAPPDATA%\DKSkyLink`에 저장돼요 (`⋯` → 설정·로그 폴더 열기).
 
+## 5. X-Plane 12 유저
+
+X-Plane 12 는 SimConnect.dll 이 필요 없고, 대신 **플러그인 + CSL 모델**이 필요해요 → [X-Plane 12 설치](XPLANE.md)
+
 다음: [실행·사용 방법](USAGE.md)

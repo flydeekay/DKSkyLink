@@ -9,7 +9,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.1).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.1, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
@@ -47,6 +47,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 | [설치 방법](docs/INSTALL.md) | 설치판/포터블, SimConnect.dll, 기체 모델 팩(FSLTL·AIG), SmartScreen 경고 |
 | [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 레이더, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
 | [서버 열기](docs/SERVER.md) | 내 PC를 서버로 쓰기, 포트포워딩, 방화벽, DDNS, 전용 서버 실행 |
+| [변경 기록](CHANGELOG.md) | 버전별 바뀐 점 |
 | [X-Plane 12 설치](docs/XPLANE.md) | 플러그인 설치, CSL 모델(Bluebell), 접속 확인, 문제 해결 |
 | [문제 해결](docs/TROUBLESHOOTING.md) | 접속 실패, 기체가 안 보임, 소리 문제, PTT 인식 |
 
