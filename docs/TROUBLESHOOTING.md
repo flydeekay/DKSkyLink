@@ -20,7 +20,7 @@
 
 | 증상 | 확인할 것 |
 |---|---|
-| 상단에 **SimConnect.dll 없음** | [설치 방법 → SimConnect.dll](INSTALL.md#2-simconnectdll) |
+| 상단에 **SimConnect.dll 없음** (MSFS를 켰을 때만 표시) | [설치 방법 → SimConnect.dll](INSTALL.md#2-simconnectdll) |
 | **MSFS 대기**에서 안 바뀜 | MSFS가 비행 화면까지 들어갔는지. DK SkyLink를 껐다 켜 보기 |
 | 실행하자마자 창이 꺼짐 | 2.3.1~2.4.4 음성판의 버그예요 → **2.4.5로 업데이트**. 꺼진 뒤 다시 실행하면 안전 모드(음성·PTT 끔)로 켜져요 ([변경 기록](../CHANGELOG.md)) |
 | VRAM 경고 | 설정 > 일반: 최대 표시 기체 수·항공사 리버리 대수 줄이기, "일반(풀) 기체도 쓰기" 끄기 |
