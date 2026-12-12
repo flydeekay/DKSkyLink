@@ -11,7 +11,7 @@ Fly with Deekay
   Plugins 폴더 (IPlugin / IBroker)         → Plugins 폴더 (DKSkyLink.Plugins.IPlugin / IBroker)
   Sounds 폴더                              → 알림음 내장
   logYYYYMMDD.txt                          → %LOCALAPPDATA%\DKSkyLink\logYYYYMMDD.txt
-  VATSIM 서버                              → 우리 서버 (친구 PC 또는 VPS). VATSIM 접속은 VATSIM 인증 클라이언트만 가능해서 지원하지 않음
+  VATSIM 서버                              → Fly with Deekay 서버 (오라클 클라우드). VATSIM 접속은 VATSIM 인증 클라이언트만 가능해서 지원하지 않음
 
 ■ 두 가지 버전
   DK SkyLink       : 멀티 + 모델 매칭 + 텍스트 교신 + VHF 음성 무전
@@ -19,16 +19,15 @@ Fly with Deekay
   둘 다 같은 서버에 같이 접속돼요. Lite 사용자는 음성만 못 듣고, 텍스트 교신과 서로 보이는 건 똑같아요.
 
 ■ 접속 (Fly with Deekay 서버)
-  서버 주소 161.33.3.170 (포트 47810)가 기본으로 들어 있어요.
+  Fly with Deekay 서버로 자동 접속해요 (주소 입력 없음).
   친구들은 콜사인·기종만 넣고 '연결'을 누르면 돼요.
-  서버를 여는 사람(디케이)은 연결 창에서 '내 PC'를 누르고 연결하면 서버가 자동으로 열려요.
 
 ■ 처음 실행
   1. vPilot이 깔려 있으면 콜사인·기종, PTT, 오디오 장치, 표시 거리, 규칙 파일(.vmr), 실패 모델 목록을 자동으로 가져와요.
      (VATSIM 로그인 ID/비밀번호는 읽지 않아요)
   2. MSFS를 켜면 자동으로 연결돼요 (2020/2024 자동 구분).
   3. 설치된 기체 목록은 vPilot 스캔 결과(ModelScanResult-*.xml)가 있으면 그걸 쓰고, 없으면 직접 스캔해요.
-  4. '연결' → 콜사인, 기종(ICAO), 서버 주소 입력.
+  4. '연결' → 콜사인, 기종(ICAO) 입력.
 
 ■ SimConnect.dll
   아래 순서로 자동으로 찾아요. 하나라도 있으면 돼요.
@@ -39,14 +38,9 @@ Fly with Deekay
   vPilot도 SDK도 없는 친구는 MSFS 개발자 모드에서 SDK를 받아 설치하거나, SDK의 SimConnect.dll을 프로그램 폴더에 복사해요.
   2024 리버리 지정 기능은 2024 SDK의 SimConnect.dll에만 있어요.
 
-■ 서버 (셋 중 하나)
-  A. 한 명의 PC가 서버: 그 사람이 서버 주소를 127.0.0.1로 두고 '연결'하면 자동으로 서버가 열려요 (또는 '서버 열기').
-     친구들은 그 PC의 IP로 접속. 인터넷 너머라면 공유기에서 TCP 47810 포트포워딩 1개만 하면 돼요 (v1과 달리 UDP 불필요).
-     처음 서버를 열 때 Windows 방화벽 창이 뜨면 '허용'을 눌러요.
-  B. 서버 전용 PC/VPS: DKSkyLinkServer.exe --port 47810 --password 비번
-     (Linux VPS는 mono로 실행: mono DKSkyLinkServer.exe --port 47810)
-  C. 같은 공유기: A와 같고 포트포워딩 불필요.
-  ※ 서버와 클라이언트는 같은 버전끼리만 접속돼요. 2.2는 2.2끼리만 (2.1 이하와는 접속 안 됨).
+■ 서버
+  Fly with Deekay 오라클 서버 한 곳에서만 멀티가 돼요. 따로 서버를 열거나 주소를 넣을 필요가 없어요 (2.4.2부터 내 PC 서버 기능 없음).
+  ※ 같은 서버 프로토콜(2.2 이상)끼리 접속돼요.
 
 ■ MSFS 설정
   - 심 자체 멀티플레이어는 꺼 주세요 (같은 사람이 두 번 보일 수 있어요).
@@ -96,9 +90,10 @@ Fly with Deekay
   IBroker로 텍스트 무전 송수신, 개인 메시지, 접속/기체 추가·삭제, 송신 상태 이벤트, PTT 제어를 쓸 수 있어요.
 
 ■ 문제 해결
+  실행하자마자 꺼짐               → 다시 실행하면 '안전 모드'(음성·PTT 끔)로 켜져요. 멀티는 그대로 돼요. 로그 폴더의 log 파일을 디케이에게 보내 주세요
   "SimConnect.dll 없음"           → 위 SimConnect.dll 항목
-  "서버가 연결을 거부했어요"       → 서버가 열려 있는지, 주소/포트 확인
-  "응답이 없어요"                  → 포트포워딩(TCP 47810), 서버 PC 방화벽
+  "서버가 연결을 거부했어요"       → Fly with Deekay 서버 점검 중인지 카페 공지 확인
+  "응답이 없어요"                  → 내 인터넷 연결, 회사·학교 망이면 TCP 47810 차단 여부
   상대 기체가 안 보임              → 표시 거리(기본 40nm), 목록의 '표시 모델' 칸, 로그 폴더의 log 파일
   송신 불가: 무전기 전원이 없어요  → 배터리/에비오닉스 스위치
   상대 말이 안 들림                → 내 COM 주파수, 수신 스위치, 조종석 COM 볼륨, 거리

@@ -8,14 +8,14 @@ X-Plane 유저는 SimConnect.dll 이 필요 없어요 (앱 상단의 "SimConnect
 | 항목 | 받는 곳 |
 |---|---|
 | X-Plane 12 (최신 업데이트 권장) | Steam 또는 X-Plane 공식 설치 프로그램 |
-| DK SkyLink 2.4.1 이상 | Fly with Deekay 카페 공지 |
+| DK SkyLink 2.4.5 이상 | Fly with Deekay 카페 공지 |
 | CSL 모델 (추천: Bluebell) | [X-Plane.org — Bluebell OBJ8 CSL packages](https://forums.x-plane.org/index.php?/files/file/37041-bluebell-obj8-csl-packages/) (제작자 [GitHub](https://github.com/oktal3700/bluebell)이 안내하는 공식 다운로드 위치) |
 
 ## 1. 플러그인 설치
 
 **방법 A (추천)** — X-Plane 을 끈 상태에서 DK SkyLink 앱 `⋯` 메뉴 → **X-Plane 12 플러그인 설치…** → X-Plane 12 폴더 확인/선택
 
-**방법 B** — `DKSkyLink_XPlane12_Plugin_2.4.1.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
+**방법 B** — `DKSkyLink_XPlane12_Plugin_2.4.5.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
 
 ```
 X-Plane 12\Resources\plugins\DKSkyLink\

@@ -9,18 +9,25 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.1, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.5, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.4.1.zip` | 음성판 설치 파일 |
-| `DKSkyLinkLite_Setup_2.4.1.zip` | Lite (음성 없음) 설치 파일 |
-| `DKSkyLink_2.4.1_Portable.zip` / `DKSkyLinkLite_2.4.1_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.4.1.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.4.5.zip` | 음성판 설치 파일 |
+| `DKSkyLinkLite_Setup_2.4.5.zip` | Lite (음성 없음) 설치 파일 |
+| `DKSkyLink_2.4.5_Portable.zip` / `DKSkyLinkLite_2.4.5_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.4.5.zip` | X-Plane 12 플러그인만 따로 |
+
+## 2.4.5 바뀐 점
+
+- **음성판이 실행 직후 꺼지던 문제 해결** — 원인: PTT용 조이스틱 조회(Windows `joyGetPosEx`) 호출 중 프로그램이 죽음. 진단판으로 범인 호출을 찾아 제거했고, 조이스틱 버튼은 Raw Input으로 그대로 받아요. 디케이 PC(조이스틱 11대)에서 정상 실행 확인.
+- **Fly with Deekay 오라클 서버 전용** — "서버 열기"·내 PC 서버·서버 주소 입력을 없앴어요. 서버 비밀번호 칸만 있어요. 설치본에 서버 프로그램도 넣지 않아요.
+- **상태 표시등** — 심·서버·모델을 초록(정상)/노랑(진행 중)/빨강(안 됨) 불로 표시
+- 비정상 종료되면 다음 실행은 음성·PTT를 끈 **안전 모드**로 켜져요. 접속 실패 이유도 로그에 남겨요.
 
 ## 2.4.1 바뀐 점
 
-- **시작하자마자 꺼지는 문제 수정** — PTT용 조이스틱 이름을 읽을 때 버퍼 크기가 맞지 않아 메모리가 깨지던 버그(Windows 오류 0xC0000374). 조이스틱 이름도 이제 한 글자가 아니라 제대로 보여요. (음성판만 해당, Lite는 영향 없음)
+- **시작하자마자 꺼지는 문제 일부 수정** — PTT용 조이스틱 이름을 읽을 때 버퍼 크기가 맞지 않아 메모리가 깨지던 버그(Windows 오류 0xC0000374). 조이스틱 이름도 이제 한 글자가 아니라 제대로 보여요. (음성판만 해당, Lite는 영향 없음)
 - 기본 서버를 Fly with Deekay 오라클 서버(`161.33.3.170`)로 변경, 예전 주소 설정은 자동으로 옮겨요
 
 ## 2.4.0 바뀐 점
@@ -35,7 +42,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 1. **설치** — 설치판을 실행해요. 관리자 권한이 필요 없어요. → [설치 방법](docs/INSTALL.md)
 2. **MSFS 실행** — DK SkyLink를 켜 두면 MSFS를 감지해서 자동으로 연결돼요. (2020/2024 자동 구분)
 3. **연결** — 오른쪽 위 **연결** → 콜사인(예: `KAL017`)과 기종(ICAO, 예: `B738`) 입력 → **연결**
-   서버 주소 `161.33.3.170`(포트 47810)는 기본으로 들어 있어요.
+   서버는 Fly with Deekay 서버로 자동 접속해요. **서버 비밀번호**는 카페 공지를 확인해 주세요.
 4. 끝. 레이더와 트래픽 목록에 접속한 사람들이 보이고, 내 심에도 상대 기체가 나타나요.
 
 자세한 사용법은 [실행·사용 방법](docs/USAGE.md)에 있어요.
@@ -46,7 +53,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 |---|---|
 | [설치 방법](docs/INSTALL.md) | 설치판/포터블, SimConnect.dll, 기체 모델 팩(FSLTL·AIG), SmartScreen 경고 |
 | [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 레이더, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
-| [서버 열기](docs/SERVER.md) | 내 PC를 서버로 쓰기, 포트포워딩, 방화벽, DDNS, 전용 서버 실행 |
+| [서버 운영](docs/SERVER.md) | (운영자용) 오라클 서버 점검·비밀번호 변경 |
 | [변경 기록](CHANGELOG.md) | 버전별 바뀐 점 |
 | [X-Plane 12 설치](docs/XPLANE.md) | 플러그인 설치, CSL 모델(Bluebell), 접속 확인, 문제 해결 |
 | [문제 해결](docs/TROUBLESHOOTING.md) | 접속 실패, 기체가 안 보임, 소리 문제, PTT 인식 |
@@ -69,7 +76,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 Linux에서 mono 참조 어셈블리(`mono-devel`)와 .NET SDK의 Roslyn으로 .NET Framework 4.8 대상 빌드를 해요.
 
 ```bash
-./build.sh                                   # out/DKSkyLink.exe, out/DKSkyLinkLite.exe, out/DKSkyLinkServer.exe
+./build.sh                                   # out/DKSkyLink.exe, out/DKSkyLinkLite.exe (클라이언트에는 서버 코드 없음), out/DKSkyLinkServer.exe
 cd installer && makensis setup.nsi           # 음성판 설치 파일
 cd installer && makensis -DLITE setup.nsi    # Lite 설치 파일
 ```

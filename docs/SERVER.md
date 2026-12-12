@@ -1,79 +1,36 @@
-# 서버 열기
+# 서버 운영 (운영자용)
 
 [← 처음으로](../README.md)
 
-DK SkyLink는 **서버 하나에 모두 접속**하는 방식이에요. 서버는 TCP 포트 **47810** 하나만 써요.
+2.4.5부터 DK SkyLink는 **Fly with Deekay 오라클 서버 한 곳에만** 접속해요. 사용자가 서버를 열거나 주소를 넣는 기능은 없어요.
 
-## 방법 A — 내 PC를 서버로 (가장 쉬움)
-
-1. DK SkyLink → **연결** → 서버 주소 옆 **"내 PC"** → **연결**
-   - 주소가 `127.0.0.1`이면 접속할 때 서버가 **자동으로 열려요**.
-   - 또는 상단 **서버 열기** 버튼으로 먼저 열어도 돼요.
-2. 처음 서버를 열 때 **Windows 보안 경고**가 뜨면 **액세스 허용**.
-3. 친구들이 접속하려면 아래 **포트포워딩**이 필요해요(같은 공유기 안이면 불필요).
-
-친구들에게 알려 줄 것: **서버 주소 + 포트 47810** (+ 비밀번호를 걸었다면 비밀번호)
-
-| 친구 위치 | 알려 줄 주소 |
+| 항목 | 값 |
 |---|---|
-| 같은 집(같은 공유기) | 내 PC의 내부 IP (`cmd` → `ipconfig` → IPv4 주소, 예: `192.168.0.10`) |
-| 다른 집(인터넷) | DDNS 주소(예: `flydeekay.iptime.org`) 또는 공인 IP |
+| 서버 | Oracle Cloud (Ubuntu), 서비스 이름 `dkskylink` |
+| 포트 | TCP 47810 |
+| 서버 프로그램 | `/opt/dkskylink/DKSkyLinkServer.dll` (.NET 8) |
+| 설정 파일 | `/etc/default/dkskylink` (포트·이름·비밀번호) |
 
-## 공유기 포트포워딩 (ipTIME)
+## 운영 도구 (`tools/server/`)
 
-1. 브라우저 주소창에 `192.168.0.1` → 관리자 로그인
-2. **관리도구 → 고급 설정 → NAT/라우터 관리 → 포트포워드 설정 → 새 규칙 추가**
-3. 입력
-   | 항목 | 값 |
-   |---|---|
-   | 규칙 이름 | DKSkyLink |
-   | 내부 IP 주소 | 서버 PC의 IPv4 (또는 "현재 접속된 IP주소로 설정") |
-   | 프로토콜 | **TCP** |
-   | 외부 포트 | 47810 ~ 47810 |
-   | 내부 포트 | 47810 ~ 47810 |
-4. **적용**
+Windows에서 더블클릭으로 쓰는 도구예요. SSH 키는 `%USERPROFILE%\Downloads\DKSkyLinkServer_Linux\oci.key` 를 써요.
 
-**권장:** 서버 PC의 내부 IP를 고정해 두세요 — 고급 설정 → 네트워크 관리 → 내부 네트워크 설정 → DHCP 서버 설정 → 수동 등록(고정 할당).
-(다른 공유기는 메뉴 이름만 다르고 설정 항목은 같아요. 펌웨어에 따라 메뉴 위치가 조금 다를 수 있어요.)
+| 파일 | 하는 일 |
+|---|---|
+| `check-server.bat` (+ `check.sh`) | 서버 점검만 (바꾸는 것 없음): 47810을 잡은 프로그램, 서비스 상태·최근 기록, 비밀번호 설정 여부. 비밀번호 값은 `***`로 가려요. 결과: `%LOCALAPPDATA%\DKSkyLink\server-check.txt` |
+| `fix-password.bat` (+ `fix-password.ps1`, `fixpw.sh`) | 서버 비밀번호 변경·해제. 저장 전 허용 밖 글자(BOM·줄바꿈 등)를 지우고, 저장된 값의 길이와 이상 글자만 보여 줘요. 결과: `%LOCALAPPDATA%\DKSkyLink\server-fix.txt` |
 
-## Windows 방화벽
+> 예전 `set-password.bat`은 쓰지 마세요. Windows PowerShell이 붙이는 BOM(`ef bb bf`)이 비밀번호로 저장돼서, 어떤 비밀번호를 넣어도 "틀렸어요"가 나왔어요.
 
-관리자 PowerShell에서 한 줄:
+## 직접 접속할 때
 
 ```powershell
-New-NetFirewallRule -DisplayName "DK SkyLink" -Direction Inbound -Protocol TCP -LocalPort 47810 -Action Allow -Profile Any
+ssh -i "$env:USERPROFILE\Downloads\DKSkyLinkServer_Linux\oci.key" ubuntu@161.33.3.170
+sudo systemctl status dkskylink
+sudo journalctl -u dkskylink -n 50
 ```
 
-또는 **고급 보안이 포함된 Windows Defender 방화벽 → 인바운드 규칙 → 새 규칙 → 포트 → TCP 47810 → 연결 허용 → 도메인·개인·공용 모두**.
+## 오라클 콘솔에서 열어 둘 것
 
-## DDNS (주소 고정)
-
-가정용 공인 IP는 가끔 바뀌어요. DDNS를 만들어 두면 IP가 바뀌어도 같은 주소로 접속돼요.
-
-1. ipTIME 관리 페이지 → **고급 설정 → 특수기능 → DDNS 설정**
-2. 호스트 이름 `원하는이름.iptime.org` + 이메일 → **추가** → 상태 "정상 등록"
-3. 확인: `cmd` → `nslookup 원하는이름.iptime.org` → 나온 주소가 내 공인 IP(네이버 "내 IP")와 같으면 성공
-
-## 방법 B — 전용 서버 실행 (PC 1대를 서버로만 / VPS)
-
-프로그램 폴더의 `DKSkyLinkServer.exe`:
-
-```
-DKSkyLinkServer.exe --port 47810 --password 비밀번호 --name "Fly with Deekay"
-```
-
-- 포터블판의 `서버 실행.bat`을 더블클릭해도 돼요.
-- Linux VPS: `mono DKSkyLinkServer.exe --port 47810` (클라우드 방화벽에서 TCP 47810 열기)
-- 로그는 실행 폴더의 `logs` 폴더에 남아요.
-
-## 외부에서 열렸는지 확인
-
-서버를 연 상태에서 [canyouseeme.org](https://canyouseeme.org)에 포트 `47810`을 넣고 **Check Port** → "Success"면 밖에서 접속돼요.
-"Error"면 서버가 열려 있는지 → 포트포워딩 → 방화벽 순서로 확인하세요.
-
-## 참고
-
-- 서버와 클라이언트는 같은 프로토콜 버전끼리만 접속돼요 (2.2 이상끼리 접속 가능).
-- 같은 콜사인으로 두 명이 접속할 수 없어요.
-
-다음: [문제 해결](TROUBLESHOOTING.md)
+- 보안 목록(Security List) Ingress: Source `0.0.0.0/0`, TCP, 포트 `47810`
+- 서버 안 iptables에도 47810 허용 (설치 스크립트가 처리)
