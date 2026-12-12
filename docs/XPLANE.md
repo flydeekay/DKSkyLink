@@ -13,9 +13,9 @@ X-Plane 유저는 SimConnect.dll 이 필요 없어요 (앱 상단의 "SimConnect
 
 ## 1. 플러그인 설치
 
-**방법 A (추천)** — X-Plane 을 끈 상태에서 DK SkyLink 앱 `⋯` 메뉴 → **X-Plane 12 플러그인 설치…** → X-Plane 12 폴더 확인/선택
+**방법 A (추천)** — X-Plane 을 끈 상태에서 DK SkyLink 앱 오른쪽 위 **설정** 메뉴 → **X-Plane 12 플러그인 설치…** → X-Plane 12 폴더 확인/선택
 
-**방법 B** — `DKSkyLink_XPlane12_Plugin_2.4.9.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
+**방법 B** — `DKSkyLink_XPlane12_Plugin_2.5.0.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
 
 ```
 X-Plane 12\Resources\plugins\DKSkyLink\
@@ -61,7 +61,7 @@ X-Plane 메뉴 **Plugins → DK SkyLink → Show callsigns** 로 호출부호 �
 | 설치 중 "덮어쓰지 못했어요" | X-Plane 을 끄고 다시 |
 | "포트 47811 을 열지 못했어요" | DK SkyLink 가 두 개 켜져 있는지 |
 
-안 되면 DK SkyLink `⋯` 메뉴 → **문제 보고용 로그 모으기** → 바탕화면의 zip 파일을 카페에 올려 주세요.
+안 되면 DK SkyLink 오른쪽 위 **설정** 메뉴 → **문제 보고용 로그 모으기** → 바탕화면의 zip 파일을 카페에 올려 주세요.
 zip 에는 플러그인 로그(`plugins\DKSkyLink\Logs\DKSkyLink_XP.log`), X-Plane `Log.txt` 의 관련 줄, CSL 설치 상태가 함께 들어가요.
 
 ## 알려진 한계 (시험판)

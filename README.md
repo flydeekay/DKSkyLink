@@ -9,16 +9,26 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.9, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.0, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.4.9.zip` | 음성판 설치 파일 |
-| `DKSkyLinkLite_Setup_2.4.9.zip` | Lite (음성 없음) 설치 파일 |
-| `DKSkyLink_2.4.9_Portable.zip` / `DKSkyLinkLite_2.4.9_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.4.9.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.5.0.zip` | 설치 파일 (추천) |
+| `DKSkyLink_2.5.0_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.5.0.zip` | X-Plane 12 플러그인만 따로 |
 
-## 2.4.9 바뀐 점
+Lite 판은 2.5.0부터 만들지 않아요 (음성 교신이 필수 기능).
+
+## 2.5.0 바뀐 점
+
+- **메인 화면이 세계 지도로** — 공항 표시, 기체를 누르면 정보와 접속 후 항로, 새 창으로 크게 보기
+- **프레임 최적화** — 세워 둔 기체는 위치를 다시 넣지 않고, 먼 기체는 덜 자주 갱신. 설정 > 일반 > **성능 모드**(프레임 우선)
+- **SimConnect.dll 자동 확보** — PC에서 찾아 쓰고, vPilot의 32비트 DLL만 있으면 32비트판으로 자동 실행
+- **심을 끄면 서버 접속도 자동으로 끊김**
+- **기종은 목록에서 선택**(오타 방지), **트래픽 콜사인 순**, `⋯` → **설정** 버튼
+- **Lite 판 중단** — 음성판만 배포
+
+## 2.4.9 바뀐 점 (2.5.0에 포함)
 
 - **실시간 지도** — 레이더 화면 왼쪽 위 **실시간 지도 보기** 버튼으로 접속자 위치·항로를 웹 지도로 (누구나 볼 수 있어요)
 - **창을 닫으면 시스템 트레이로** — 무전·기체 표시는 계속, 트레이 아이콘 더블클릭으로 열기, 오른쪽 클릭 → 종료 (설정 > 일반에서 끄기 가능)
@@ -65,7 +75,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 2. **MSFS 실행** — DK SkyLink를 켜 두면 MSFS를 감지해서 자동으로 연결돼요. (2020/2024 자동 구분)
 3. **연결** — 오른쪽 위 **연결** → 콜사인(예: `KAL017`)과 기종(ICAO, 예: `B738`) 입력 → **연결**
    서버는 Fly with Deekay 서버로 자동 접속해요. **서버 비밀번호**는 카페 공지를 확인해 주세요.
-4. 끝. 레이더와 트래픽 목록에 접속한 사람들이 보이고, 내 심에도 상대 기체가 나타나요.
+4. 끝. 지도와 트래픽 목록에 접속한 사람들이 보이고, 내 심에도 상대 기체가 나타나요.
 
 자세한 사용법은 [실행·사용 방법](docs/USAGE.md)에 있어요.
 
@@ -74,7 +84,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 | 문서 | 내용 |
 |---|---|
 | [설치 방법](docs/INSTALL.md) | 설치판/포터블, SimConnect.dll, 기체 모델 팩(FSLTL·AIG), SmartScreen 경고 |
-| [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 레이더, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
+| [실행·사용 방법](docs/USAGE.md) | 연결, 화면 설명, 지도, 텍스트 교신, 음성 무전·PTT, 모델 매칭(VMR) |
 | [변경 기록](CHANGELOG.md) | 버전별 바뀐 점 |
 | [X-Plane 12 설치](docs/XPLANE.md) | 플러그인 설치, CSL 모델(Bluebell), 접속 확인, 문제 해결 |
 | [문제 해결](docs/TROUBLESHOOTING.md) | 접속 실패, 기체가 안 보임, 소리 문제, PTT 인식 |
@@ -97,14 +107,13 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 Linux에서 mono 참조 어셈블리(`mono-devel`)와 .NET SDK의 Roslyn으로 .NET Framework 4.8 대상 빌드를 해요.
 
 ```bash
-./build.sh                                   # out/DKSkyLink.exe, out/DKSkyLinkLite.exe
-cd installer && makensis setup.nsi           # 음성판 설치 파일
-cd installer && makensis -DLITE setup.nsi    # Lite 설치 파일
+./build.sh                                   # out/DKSkyLink.exe (x64), out/DKSkyLink32.exe (x86)
+cd installer && makensis setup.nsi           # 설치 파일
 ```
 
 X-Plane 플러그인은 `xplane/build.sh` 로 교차 빌드해요 (zig c++, [XPMP2](https://github.com/TwinFan/XPMP2) v3.8.0 소스와 X-Plane SDK 4.4.0 필요, `XPMP2=` `SDK=` 로 경로 지정).
 
-음성판은 `VOICE` 기호를 켜고, Lite는 음성·PTT 소스(`Audio/WinMM.cs`, `Audio/VoiceEngine.cs`, `Input/PttInput.cs`)를 빼고 빌드해요.
+`VOICE` 기호를 켜고 x64·x86 두 번 빌드해요. x86(32비트)판은 64비트 SimConnect.dll 이 없고 vPilot 등의 32비트 DLL만 있을 때 앱이 자동으로 바꿔서 켜요.
 
 ## 라이선스
 

@@ -13,10 +13,9 @@ Fly with Deekay
   logYYYYMMDD.txt                          → %LOCALAPPDATA%\DKSkyLink\logYYYYMMDD.txt
   VATSIM 서버                              → Fly with Deekay 서버. VATSIM 접속은 VATSIM 인증 클라이언트만 가능해서 지원하지 않음
 
-■ 두 가지 버전
-  DK SkyLink       : 멀티 + 모델 매칭 + 텍스트 교신 + VHF 음성 무전
-  DK SkyLink Lite  : 멀티 + 모델 매칭 + 텍스트 교신 (음성·PTT 기능을 아예 빼서 가벼움)
-  둘 다 같은 서버에 같이 접속돼요. Lite 사용자는 음성만 못 듣고, 텍스트 교신과 서로 보이는 건 똑같아요.
+■ 버전
+  DK SkyLink   : 멀티 + 모델 매칭 + 텍스트 교신 + VHF 음성 무전 (Lite 판은 2.5.0부터 없음)
+  DKSkyLink32.exe 는 64비트 SimConnect.dll 이 없고 vPilot 의 32비트 DLL만 있을 때 앱이 자동으로 바꿔서 켜는 32비트판이에요.
 
 ■ 접속 (Fly with Deekay 서버)
   Fly with Deekay 서버로 자동 접속해요 (주소 입력 없음).
@@ -29,14 +28,13 @@ Fly with Deekay
   3. 설치된 기체 목록은 vPilot 스캔 결과(ModelScanResult-*.xml)가 있으면 그걸 쓰고, 없으면 직접 스캔해요.
   4. '연결' → 콜사인, 기종(ICAO) 입력.
 
-■ SimConnect.dll
-  아래 순서로 자동으로 찾아요. 하나라도 있으면 돼요.
-   - DKSkyLink.exe와 같은 폴더
-   - MSFS 2024 SDK → MSFS SDK(2020) 의 SimConnect SDK\lib\SimConnect.dll
-   - %LOCALAPPDATA%\vPilot\SimConnect.dll  (vPilot 설치자는 그대로 됨, 단 2024 리버리 지정 불가)
-  여러 개가 있으면 2024 리버리 지정 기능이 들어 있는 DLL을 먼저 골라요.
-  vPilot도 SDK도 없는 친구는 MSFS 개발자 모드에서 SDK를 받아 설치하거나, SDK의 SimConnect.dll을 프로그램 폴더에 복사해요.
-  2024 리버리 지정 기능은 2024 SDK의 SimConnect.dll에만 있어요.
+■ SimConnect.dll (MSFS 연결에 필요, 마이크로소프트 SDK 파일이라 같이 배포하지 않음)
+  앱이 알아서 찾아요:
+   - 프로그램 폴더, MSFS 2024 SDK / MSFS SDK(2020) 의 SimConnect SDK\lib\SimConnect.dll
+   - 없으면 PC 안(Program Files, AppData, SDK 폴더 등)을 한 번 찾아서 64비트 DLL을 복사해 둬요.
+   - 64비트는 없고 vPilot 의 DLL(32비트)만 있으면 32비트판(DKSkyLink32.exe)으로 자동으로 다시 켜요 (2024 리버리 지정만 안 됨).
+  아무것도 없으면: MSFS 설정 → 일반 → 개발자 모드 켜기 → 위쪽 개발자 메뉴 Help → SDK Installer 로 SDK 설치 후 다시 실행.
+  2024 리버리 지정 기능은 2024 SDK의 64비트 SimConnect.dll에만 있어요.
 
 ■ 서버
   Fly with Deekay 서버 한 곳에서 멀티가 돼요. 주소를 넣을 필요가 없어요.
@@ -89,7 +87,7 @@ Fly with Deekay
   IBroker로 텍스트 무전 송수신, 개인 메시지, 접속/기체 추가·삭제, 송신 상태 이벤트, PTT 제어를 쓸 수 있어요.
 
 ■ 문제 해결
-  안 될 때는 ⋯ 메뉴 → '문제 보고용 로그 모으기' → 바탕화면에 생긴 zip 파일을 디케이에게 보내 주세요.
+  안 될 때는 오른쪽 위 "설정" 메뉴 → '문제 보고용 로그 모으기' → 바탕화면에 생긴 zip 파일을 디케이에게 보내 주세요.
   (앱 로그, 설정(서버 비밀번호는 지움), X-Plane 플러그인 로그, X-Plane Log.txt 관련 줄이 들어가요)
   실행하자마자 꺼짐               → 다시 실행하면 '안전 모드'(음성·PTT 끔)로 켜져요. 멀티는 그대로 돼요. 로그 폴더의 log 파일을 디케이에게 보내 주세요
   "SimConnect.dll 없음"           → 위 SimConnect.dll 항목
@@ -101,7 +99,7 @@ Fly with Deekay
   설정·로그 폴더: %LOCALAPPDATA%\DKSkyLink
 
 ■ X-Plane 12 (2.4 새 기능, 시험판)
-  1) ⋯ 메뉴 → "X-Plane 12 플러그인 설치…" (또는 XPlanePlugin\DKSkyLink 폴더를 X-Plane 12\Resources\plugins 에 복사)
+  1) 오른쪽 위 "설정" 메뉴 → "X-Plane 12 플러그인 설치…" (또는 XPlanePlugin\DKSkyLink 폴더를 X-Plane 12\Resources\plugins 에 복사)
   2) CSL 모델(Bluebell 등)을 X-Plane 12\Resources\plugins\DKSkyLink\Resources\CSL 에 넣기
      (xPilot 을 쓰고 있으면 xPilot 의 CSL 폴더를 자동으로 같이 써요)
   3) DK SkyLink 앱을 켠 상태에서 X-Plane 실행 → 상단에 "● X-Plane 12" 표시
