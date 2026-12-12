@@ -9,14 +9,22 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.5, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.4.6, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.4.5.zip` | 음성판 설치 파일 |
-| `DKSkyLinkLite_Setup_2.4.5.zip` | Lite (음성 없음) 설치 파일 |
-| `DKSkyLink_2.4.5_Portable.zip` / `DKSkyLinkLite_2.4.5_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.4.5.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.4.6.zip` | 음성판 설치 파일 |
+| `DKSkyLinkLite_Setup_2.4.6.zip` | Lite (음성 없음) 설치 파일 |
+| `DKSkyLink_2.4.6_Portable.zip` / `DKSkyLinkLite_2.4.6_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.4.6.zip` | X-Plane 12 플러그인만 따로 |
+
+## 2.4.6 바뀐 점
+
+- **Fly with Deekay 유튜브 채널 카드** — 오른쪽 아래 카드를 누르면 채널, **구독** 버튼을 누르면 구독 확인 창으로 열려요 (`⋯` 메뉴에도 바로가기)
+- **PTT를 놓을 때 "칙"** — 무전기 스켈치처럼 짧은 소리 (설정 > 오디오에서 끄기 가능, 음성판)
+- **혼신 알림** — 내가 송신하는 중에 같은 주파수에서 다른 사람도 송신하면 혼신음 + "혼신: ○○도 동시에 송신 중" 안내 (음성판)
+- **문제 보고용 로그 모으기** — `⋯` 메뉴 → 바탕화면에 zip 하나 (앱 로그, 설정(서버 비밀번호 지움), X-Plane 플러그인 로그, X-Plane Log.txt 관련 줄)
+- X-Plane 플러그인 로그 파일 추가 (`plugins\DKSkyLink\Logs\DKSkyLink_XP.log`), 앱·플러그인 모두 1분마다 상태 기록
 
 ## 2.4.5 바뀐 점
 
