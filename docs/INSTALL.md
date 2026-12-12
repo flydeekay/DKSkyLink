@@ -5,7 +5,7 @@
 ## 1. 프로그램 설치
 
 ### 설치판 (추천)
-1. [README의 다운로드 표](../README.md#다운로드)에서 링크를 눌러 `DKSkyLink_Setup_2.3.0.exe`(음성판) 또는 `DKSkyLinkLite_Setup_2.3.0.exe`(Lite)를 받아요.
+1. 카페 공지에서 `DKSkyLink_Setup_x.y.z.exe`(음성판) 또는 `DKSkyLinkLite_Setup_x.y.z.exe`(Lite)를 받아요.
 2. 실행하면 **"Windows의 PC 보호"** 창이 뜰 수 있어요 → **추가 정보** → **실행**.
    (코드 서명 인증서가 없는 프로그램이라 뜨는 경고예요.)
 3. 설치 위치는 기본값(`%LOCALAPPDATA%\Programs\DK SkyLink`) 그대로 **설치**. 관리자 권한이 필요 없어요.
