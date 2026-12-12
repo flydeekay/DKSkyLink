@@ -11,7 +11,7 @@ Fly with Deekay
   Plugins 폴더 (IPlugin / IBroker)         → Plugins 폴더 (DKSkyLink.Plugins.IPlugin / IBroker)
   Sounds 폴더                              → 알림음 내장
   logYYYYMMDD.txt                          → %LOCALAPPDATA%\DKSkyLink\logYYYYMMDD.txt
-  VATSIM 서버                              → Fly with Deekay 서버 (오라클 클라우드). VATSIM 접속은 VATSIM 인증 클라이언트만 가능해서 지원하지 않음
+  VATSIM 서버                              → Fly with Deekay 서버. VATSIM 접속은 VATSIM 인증 클라이언트만 가능해서 지원하지 않음
 
 ■ 두 가지 버전
   DK SkyLink       : 멀티 + 모델 매칭 + 텍스트 교신 + VHF 음성 무전
@@ -39,7 +39,7 @@ Fly with Deekay
   2024 리버리 지정 기능은 2024 SDK의 SimConnect.dll에만 있어요.
 
 ■ 서버
-  Fly with Deekay 오라클 서버 한 곳에서만 멀티가 돼요. 따로 서버를 열거나 주소를 넣을 필요가 없어요 (2.4.2부터 내 PC 서버 기능 없음).
+  Fly with Deekay 서버 한 곳에서 멀티가 돼요. 주소를 넣을 필요가 없어요.
   ※ 같은 서버 프로토콜(2.2 이상)끼리 접속돼요.
 
 ■ MSFS 설정
@@ -93,7 +93,7 @@ Fly with Deekay
   실행하자마자 꺼짐               → 다시 실행하면 '안전 모드'(음성·PTT 끔)로 켜져요. 멀티는 그대로 돼요. 로그 폴더의 log 파일을 디케이에게 보내 주세요
   "SimConnect.dll 없음"           → 위 SimConnect.dll 항목
   "서버가 연결을 거부했어요"       → Fly with Deekay 서버 점검 중인지 카페 공지 확인
-  "응답이 없어요"                  → 내 인터넷 연결, 회사·학교 망이면 TCP 47810 차단 여부
+  "응답이 없어요"                  → 내 인터넷 연결, 회사·학교 망 차단 여부
   상대 기체가 안 보임              → 표시 거리(기본 40nm), 목록의 '표시 모델' 칸, 로그 폴더의 log 파일
   송신 불가: 무전기 전원이 없어요  → 배터리/에비오닉스 스위치
   상대 말이 안 들림                → 내 COM 주파수, 수신 스위치, 조종석 COM 볼륨, 거리

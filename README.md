@@ -21,14 +21,14 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 ## 2.4.5 바뀐 점
 
 - **음성판이 실행 직후 꺼지던 문제 해결** — 원인: PTT용 조이스틱 조회(Windows `joyGetPosEx`) 호출 중 프로그램이 죽음. 진단판으로 범인 호출을 찾아 제거했고, 조이스틱 버튼은 Raw Input으로 그대로 받아요. 디케이 PC(조이스틱 11대)에서 정상 실행 확인.
-- **Fly with Deekay 오라클 서버 전용** — "서버 열기"·내 PC 서버·서버 주소 입력을 없앴어요. 서버 비밀번호 칸만 있어요. 설치본에 서버 프로그램도 넣지 않아요.
+- **Fly with Deekay 서버 전용** — 연결 창은 콜사인·기종·이름·서버 비밀번호만 있어요. 서버 주소는 넣을 필요가 없어요.
 - **상태 표시등** — 심·서버·모델을 초록(정상)/노랑(진행 중)/빨강(안 됨) 불로 표시
 - 비정상 종료되면 다음 실행은 음성·PTT를 끈 **안전 모드**로 켜져요. 접속 실패 이유도 로그에 남겨요.
 
 ## 2.4.1 바뀐 점
 
 - **시작하자마자 꺼지는 문제 일부 수정** — PTT용 조이스틱 이름을 읽을 때 버퍼 크기가 맞지 않아 메모리가 깨지던 버그(Windows 오류 0xC0000374). 조이스틱 이름도 이제 한 글자가 아니라 제대로 보여요. (음성판만 해당, Lite는 영향 없음)
-- 기본 서버를 Fly with Deekay 오라클 서버(`161.33.3.170`)로 변경, 예전 주소 설정은 자동으로 옮겨요
+- 기본 서버를 Fly with Deekay 서버로 변경, 예전 주소 설정은 자동으로 옮겨요
 
 ## 2.4.0 바뀐 점
 
@@ -75,7 +75,7 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 Linux에서 mono 참조 어셈블리(`mono-devel`)와 .NET SDK의 Roslyn으로 .NET Framework 4.8 대상 빌드를 해요.
 
 ```bash
-./build.sh                                   # out/DKSkyLink.exe, out/DKSkyLinkLite.exe (클라이언트에는 서버 코드 없음), out/DKSkyLinkServer.exe
+./build.sh                                   # out/DKSkyLink.exe, out/DKSkyLinkLite.exe
 cd installer && makensis setup.nsi           # 음성판 설치 파일
 cd installer && makensis -DLITE setup.nsi    # Lite 설치 파일
 ```
