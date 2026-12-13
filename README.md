@@ -135,5 +135,5 @@ X-Plane 플러그인은 `xplane/build.sh` 로 교차 빌드해요 (zig c++, [XPM
 
 ## 라이선스
 
-[GPL-3.0](LICENSE) — 수정·재배포할 수 있지만, 수정한 프로그램을 배포할 때는 소스도 같은 라이선스로 공개해야 해요.
-X-Plane 플러그인은 XPMP2(MIT, `xplane/third_party/XPMP2-LICENSE.txt`)를 포함해요.
+[독점 라이선스 (All Rights Reserved)](LICENSE) — 저작권은 Fly with Deekay(디케이)에게 있어요. 공식 배포본을 내려받아 공식 서버에 접속해 개인적으로 쓰는 것만 허용되고, 복제·재배포·수정·역분석은 허가 없이는 안 돼요.
+X-Plane 플러그인에 포함된 XPMP2는 MIT 라이선스예요 (`xplane/third_party/XPMP2-LICENSE.txt`).
