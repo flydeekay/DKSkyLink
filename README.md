@@ -120,19 +120,6 @@ Lite 판은 2.5.0부터 만들지 않아요 (음성 교신이 필수 기능).
 - 심 자체 멀티플레이어는 꺼 주세요. 같은 사람이 두 번 보일 수 있어요.
 - 서명되지 않은 프로그램이라 Windows SmartScreen 경고가 뜰 수 있어요 → **추가 정보 → 실행**.
 
-## 소스에서 빌드
-
-Linux에서 mono 참조 어셈블리(`mono-devel`)와 .NET SDK의 Roslyn으로 .NET Framework 4.8 대상 빌드를 해요.
-
-```bash
-./build.sh                                   # out/DKSkyLink.exe (x64), out/DKSkyLink32.exe (x86)
-cd installer && makensis setup.nsi           # 설치 파일
-```
-
-X-Plane 플러그인은 `xplane/build.sh` 로 교차 빌드해요 (zig c++, [XPMP2](https://github.com/TwinFan/XPMP2) v3.8.0 소스와 X-Plane SDK 4.4.0 필요, `XPMP2=` `SDK=` 로 경로 지정).
-
-`VOICE` 기호를 켜고 x64·x86 두 번 빌드해요. x86(32비트)판은 64비트 SimConnect.dll 이 없고 vPilot 등의 32비트 DLL만 있을 때 앱이 자동으로 바꿔서 켜요.
-
 ## 라이선스
 
 [독점 라이선스 (All Rights Reserved)](LICENSE) — 저작권은 Fly with Deekay(디케이)에게 있어요. 공식 배포본을 내려받아 공식 서버에 접속해 개인적으로 쓰는 것만 허용되고, 복제·재배포·수정·역분석은 허가 없이는 안 돼요.
