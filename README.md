@@ -9,15 +9,21 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.1, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.2, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.5.1.zip` | 설치 파일 (추천) |
-| `DKSkyLink_2.5.1_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.5.1.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.5.2.zip` | 설치 파일 (추천) |
+| `DKSkyLink_2.5.2_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.5.2.zip` | X-Plane 12 플러그인만 따로 |
 
 Lite 판은 2.5.0부터 만들지 않아요 (음성 교신이 필수 기능).
+
+## 2.5.2 바뀐 점
+
+- **콜사인은 항공사 3자리 + 편명만** (예: KAL017) — HL2580 같은 등록번호는 경고가 떠요 (접속은 되지만 다른 사람들이 올바른 기체로 볼 수 없음)
+- **항공사 리버리가 없으면 같은 기종 모델 중 무작위** (콜사인마다 고정)
+- 업데이트 안내에 GitHub 다운로드 링크
 
 ## 2.5.1 바뀐 점
 
