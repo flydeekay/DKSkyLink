@@ -15,7 +15,7 @@ X-Plane 유저는 SimConnect.dll 이 필요 없어요 (앱 상단의 "SimConnect
 
 **방법 A (추천)** — X-Plane 을 끈 상태에서 DK SkyLink 앱 오른쪽 위 **설정** 메뉴 → **X-Plane 12 플러그인 설치…** → X-Plane 12 폴더 확인/선택
 
-**방법 B** — `DKSkyLink_XPlane12_Plugin_2.5.0.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
+**방법 B** — `DKSkyLink_XPlane12_Plugin_2.5.1.zip` 을 풀어 `DKSkyLink` 폴더를 통째로 `X-Plane 12\Resources\plugins\` 에 넣기
 
 ```
 X-Plane 12\Resources\plugins\DKSkyLink\

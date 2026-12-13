@@ -9,15 +9,22 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.0, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.1, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.5.0.zip` | 설치 파일 (추천) |
-| `DKSkyLink_2.5.0_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.5.0.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.5.1.zip` | 설치 파일 (추천) |
+| `DKSkyLink_2.5.1_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.5.1.zip` | X-Plane 12 플러그인만 따로 |
 
 Lite 판은 2.5.0부터 만들지 않아요 (음성 교신이 필수 기능).
+
+## 2.5.1 바뀐 점
+
+- **앱 버전 확인** — 트래픽 목록·지도에 상대 앱 버전 표시(낮으면 주황색), 예전 버전 접속 안내, 앱을 켤 때 새 버전 알림
+- **위치에 속도 값을 같이 보냄** — 곡선·예측이 정확해지고 0.1초 덜 늦게 보임 (2.5.1끼리)
+- **서 있을 때는 5초에 한 번만 전송**
+- **이륙 피치 기록** — X-Plane↔MSFS 기수 방향 문제 확인용 (로그 묶음에 들어가요)
 
 ## 2.5.0 바뀐 점
 
