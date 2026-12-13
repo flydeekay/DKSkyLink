@@ -9,15 +9,20 @@ Fly with Deekay 커뮤니티에서 만들었어요.
 
 현재 Fly with Deekay 회원에게만 따로 배포하고 있어요. 설치 파일은 카페 공지를 확인해 주세요.
 
-저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.2, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
+저장소 접근 권한이 있는 분은 [`release/`](release/) 폴더에서 받을 수 있어요 (최신 2.5.3, 파일 설명은 [release/README.md](release/README.md), 지난 변경은 [CHANGELOG.md](CHANGELOG.md)).
 
 | 파일 | 내용 |
 |---|---|
-| `DKSkyLink_Setup_2.5.2.zip` | 설치 파일 (추천) |
-| `DKSkyLink_2.5.2_Portable.zip` | 설치 없이 쓰는 버전 |
-| `DKSkyLink_XPlane12_Plugin_2.5.2.zip` | X-Plane 12 플러그인만 따로 |
+| `DKSkyLink_Setup_2.5.3.zip` | 설치 파일 (추천) |
+| `DKSkyLink_2.5.3_Portable.zip` | 설치 없이 쓰는 버전 |
+| `DKSkyLink_XPlane12_Plugin_2.5.3.zip` | X-Plane 12 플러그인만 따로 |
 
 Lite 판은 2.5.0부터 만들지 않아요 (음성 교신이 필수 기능).
+
+## 2.5.3 바뀐 점
+
+- **착륙·이륙 중 상대 기체가 위아래로 출렁이던 것 수정** — 공중에서는 상대 해발 고도를 그대로 쓰고, 바퀴 200ft 아래부터만 내 심 지형에 서서히 맞춰요 (MSFS)
+- **상대 기체 랜딩기어** — 기어를 내리라는 신호와 바퀴별 기어 위치까지 넣어요 (6초에 걸쳐 천천히). 실제로 내려왔는지 로그에 남겨요 (MSFS)
 
 ## 2.5.2 바뀐 점
 
