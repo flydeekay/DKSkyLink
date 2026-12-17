@@ -18,7 +18,7 @@
 | 운영체제 | Windows 10 (1903 이상) 또는 Windows 11 |
 | 런타임 | .NET Framework 4.8 (최신 Windows에 기본 포함) |
 | 시뮬레이터 | MSFS 2020 / MSFS 2024 / X-Plane 12 중 하나 |
-| 서버 비밀번호 | Fly with Deekay 카페 공지 참고 |
+| 서버 비밀번호 | Fly with Deekay 채널 혹은 카페 공지 참고 |
 | MSFS 유저 | **SimConnect.dll** 필요 (아래 설치 참고) |
 | X-Plane 유저 | **플러그인 + CSL 모델** 필요 (SimConnect는 필요 없음) |
 
