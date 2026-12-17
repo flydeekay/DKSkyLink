@@ -31,8 +31,7 @@
 | 파일 | 대상 | 설명 |
 |---|---|---|
 | `DKSkyLink_Setup_x.y.z.zip` | 대부분 (권장) | 설치판. 압축을 풀고 설치 파일을 실행합니다. |
-| `DKSkyLink_x.y.z_Portable.zip` | 설치 없이 쓰려는 분 | 포터블판. 압축만 풀어 실행합니다. |
-| `DKSkyLink_XPlane12_Plugin_x.y.z.zip` | X-Plane 12 유저 | 플러그인만 따로 (설치판·포터블에도 들어 있습니다). |
+| `DKSkyLink_x.y.z_Portable.zip` | 설치 없이 쓰려는 분 | 포터블판. 압축만 풀어 실행 |
 
 받는 곳: 이 저장소의 **Releases** 페이지, 또는 Fly with Deekay 카페 공지.
 
